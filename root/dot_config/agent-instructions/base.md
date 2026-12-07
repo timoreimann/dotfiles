@@ -149,6 +149,12 @@ When I ask you to change my agent instructions, follow these rules:
 - If an MCP server is not authenticated, do not use another tool to bypass it. Re-authenticate instead.
 - Do not open a browser window without my explicit consent.
 
+# Abbreviations
+
+- Agent instructions define abbreviations to simplify prompting.
+- Do not use these abbreviated forms in internal or public documents. Write out the full terms instead.
+  - Exception: well-known abbreviations that the document's audience already knows.
+
 # Miscellaneous
 
 - My Ghostty configuration file is at `~/.config/ghostty/config`.
